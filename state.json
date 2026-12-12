@@ -1,8 +1,8 @@
 {
   "watches": {
     "1": {
-      "last_check": "2026-12-11T12:15:02+00:00",
-      "fail_streak": 0,
+      "last_check": "2026-12-12T06:03:09+00:00",
+      "fail_streak": 1,
       "last_price": 6592,
       "last_date": "2026-12-20",
       "best_price": 6361,
@@ -188,8 +188,8 @@
       "last_alert_at": "2026-12-11T12:15:02+00:00"
     },
     "2": {
-      "last_check": "2026-12-11T12:15:05+00:00",
-      "fail_streak": 0,
+      "last_check": "2026-12-12T06:03:21+00:00",
+      "fail_streak": 1,
       "last_price": 51588,
       "last_date": "2027-05-10",
       "best_price": 43375,
@@ -501,6 +501,6 @@
     }
   },
   "tg_offset": 131341167,
-  "last_full_check": "2026-12-11T12:15:05+00:00",
+  "last_full_check": "2026-12-12T06:03:21+00:00",
   "warned_failing": false
 }
