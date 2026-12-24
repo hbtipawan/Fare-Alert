@@ -1,8 +1,8 @@
 {
   "watches": {
     "2": {
-      "last_check": "2026-12-24T17:53:54+00:00",
-      "fail_streak": 0,
+      "last_check": "2026-12-24T22:41:04+00:00",
+      "fail_streak": 1,
       "last_price": 42798,
       "last_date": "2027-05-10",
       "best_price": 42740,
@@ -314,6 +314,6 @@
     }
   },
   "tg_offset": 131341167,
-  "last_full_check": "2026-12-24T17:53:55+00:00",
+  "last_full_check": "2026-12-24T22:41:04+00:00",
   "warned_failing": false
 }
